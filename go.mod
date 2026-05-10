@@ -44,7 +44,7 @@ require (
 	github.com/oschwald/maxminddb-golang v1.13.1
 	github.com/r3labs/diff/v3 v3.0.2
 	github.com/rot256/pblind v0.0.0-20250826112722-8244c3966ed3
-	github.com/rubenv/sql-migrate v1.8.0
+	github.com/rubenv/sql-migrate v1.8.1
 	github.com/safing/jess v0.3.5
 	github.com/safing/structures v1.2.0
 	github.com/seehuhn/fortuna v1.0.2
